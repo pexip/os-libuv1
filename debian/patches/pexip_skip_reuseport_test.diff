@@ -1,0 +1,11 @@
+--- a/test/test-udp-reuseport.c
++++ b/test/test-udp-reuseport.c
+@@ -35,6 +35,8 @@
+   uv_udp_t handle1, handle2, handle3;
+   int r;
+ 
++  RETURN_SKIP("udp_reuseport test does not work on build daemons");
++
+   ASSERT_OK(uv_ip4_addr("127.0.0.1", TEST_PORT, &addr1));
+   ASSERT_OK(uv_ip4_addr("127.0.0.1", TEST_PORT_2, &addr2));
+   ASSERT_OK(uv_ip4_addr("127.0.0.1", TEST_PORT_3, &addr3));

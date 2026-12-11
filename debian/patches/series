@@ -7,3 +7,4 @@ privacy-breach-generic.patch
 fix-thread-priority-test
 sh4-disable-io_uring.patch
 pexip_fix_spawn_test
+pexip_skip_reuseport_test.diff
